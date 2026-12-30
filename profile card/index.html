@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <style>
+        *, *::before, *::after{
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #e8eef5;
+            color: #243247;
+        }
+        .container {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .profile-card {
+            width: 320px;
+            max-width: 100%;
+            padding: 28px;
+            border: 1px solid #dce3ec;
+            border-radius: 16px;
+            background-color: white;
+            text-align: center;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+        }
+        .avatar{
+            width: 90px;
+            height: 90px;
+            border-radius: 90px;
+            margin: 0 auto 16px;
+            background-color: #dbeafe;
+            color: #2563eb;
+            font-size: 32px;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .profile-card h2 {
+            margin: 0 0 8px;
+        }
+        .job {
+            margin: 0;
+            color: #64748b;
+            font-size: 14px;
+        }
+        .description {
+            margin: 16px 0;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #475569;
+        }
+        .stats{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 16px 0;
+            margin: 20px 0;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .stat h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+        .stat p {
+            margin: 5px 0 0;
+            font-size: 12px;
+            color: #64748b;
+        }
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 1px solid #2563eb;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .primary {
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .secondary {
+            background-color: white;
+            color: #2563eb;
+        }
+        .primary:hover {
+            background-color: #1d4ed8;
+        }
+
+        .secondary:hover {
+            background-color: #eff6ff;
+        }
+    </style>
+   
+</head>
+<body>
+    <main class="container">
+        <div class="profile-card">
+            <div class="avatar">AM</div>
+            <h2>Aung Min</h2>
+            <p class="job">Fronted Developer</p>
+            <p class="description">I love building beautiful and responsive websites using HTML and CSS</p>
+            <div class="stats">
+                <div class="stat">
+                    <h3>12</h3>
+                    <p>Projects</p>
+                </div>
+                <div class="stat">
+                    <h3>240</h3>
+                    <p>Followers</p>
+                </div>
+                <div class="stat">
+                    <h3>180</h3>
+                    <p>Following</p>
+                </div>
+            </div>
+            <div class="buttons">
+                <a href="#" class="btn primary">Follow</a>
+                <a href="#" class="btn secondary">Message</a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
